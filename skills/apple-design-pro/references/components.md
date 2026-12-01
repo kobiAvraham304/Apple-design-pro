@@ -1,0 +1,10 @@
+# Interactive component contracts
+For each modified component document role, states, inputs/events, accessible name, focus, keyboard, touch, responsiveness and RTL, error/recovery, data/permission contract. Prefer existing accessible/native primitives over homegrown controls.
+- Button: visible verb, pending state and duplicate submit guard; no link disguised as action; explicit disabled reason when useful. Icon-only buttons have names. Do not disable paste or browser-native behavior unnecessarily.
+- Forms: label linked to input; autofill/input mode when appropriate; field and submission error; preserve unsaved input; focus invalid field or error summary as appropriate. Confirm destructive/irreversible operations.
+- Dialog/sheet/popover: proper semantic role; manage initial and return focus for modal; Escape/dismiss where safe; avoid clipping on keyboard resize; no gesture-only action. Outside clicks appropriate only for non-destructive dismissal.
+- Navigation: active state, accessible labels, browser history/deep link, back behavior; peer tabs vs nested routes; keep hidden mobile alternatives out of focus order. Avoid duplicate actions.
+- Data table/KPI: real data, unit, period, target, source/freshness when relevant; preserve sort/filter/search/pagination/export. Use accessible table semantics; avoid truncation without access to full value. Provide chart summaries and exact values; choose axis direction intentionally in RTL.
+- Async states: loading, empty, error, retry, success, offline if supported, access denied; no stale success message; distinguish optimistic updates from server acknowledgement; avoid layout jumps.
+- Motion: use state-driven CSS for simple interactions, a spring only when justified; interruption and cancel, touch scroll compatibility, reduced-motion fallback. Do not animate full-page blur or force smooth scroll for critical tasks.
+- Icons/typography: consistent icon semantics; mirror directions only where appropriate; isolate mixed Hebrew/English/IDs; support system font scaling; preserve focus visibility and contrast on all states.
