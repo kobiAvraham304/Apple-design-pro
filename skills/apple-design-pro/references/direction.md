@@ -1,0 +1,11 @@
+# Product direction and distinctive design
+Purpose profiles (choose primary):
+- Operate: stable hierarchy, information density proportional to task, fast scan and actions, restrained color, keyboard navigation, no gratuitous hero sections.
+- Persuade: explicit proposition, credible proof, purposeful visual rhythm, truthful calls to action; distinct editorial composition rather than generic SaaS tiles.
+- Read: readable measure, typographic levels, navigation context, search and progressive disclosure.
+- Experience: content-led composition, expressive pacing where appropriate, no effect that hides the work.
+For new or broad redesign: identify user job, frequent journey, brand traits and anti-traits; choose a reference direction from the product itself rather than copying another brand. Consider two distinct design approaches with a meaningful difference in hierarchy/layout or interaction, not merely colors. Choose one using task completion, recognizable identity, accessibility and implementation cost. Provide a short rationale. Retain the existing identity for targeted fixes.
+## Design contract
+Capture semantic colors (including disabled/focus/error), text roles and font fallbacks including Hebrew, spacing/density scale, grid, radius, elevation, icon rules, motion roles, breakpoints, component variants, state and RTL rules. Mark exact exceptions by surface. Prefer existing DESIGN.md or equivalent; update only with authorization and retain unrelated decisions. If no repository, return compact portable tokens and rules. Avoid adding a parallel token system or hardcoded one-off values. Use tokens as a contract between screens, not a rigid visual template.
+## Anti-generic inspection
+Check for interchangeable branding, decorative badges and icons, repeated cards with no semantic role, gratuitous gradients, huge headings in operational screens, identical CTA weights, fake illustrations and unnecessary subtitles. Remove only what impedes the task or identity. Add distinction through typography, composition, product-specific content and well-designed interactions. Use real product content, not fictitious metrics or testimonials. Do not prohibit cards or gradients categorically: require purpose and contrast.
