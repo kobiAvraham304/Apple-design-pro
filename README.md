@@ -1,36 +1,61 @@
-# Apple Design Pro 4.0 — Creative Craft & Engineering
+# Kavform Studio
 
-An independent UI/UX design and frontend engineering skill for Codex and compatible agent-skill hosts. Not affiliated with Apple. The established technical name remains for compatibility; see commercial readiness before commercial distribution.
+![Kavform Studio — Design with intent. Build with evidence.](skills/apple-design-pro/assets/brand-banner.svg)
 
-**4.0.0** adds an original creative direction and optical craft system, product-specific playbooks, interaction design, reference analysis, structured design review, a controlled benchmark kit and optional visual comparison. It retains all v3 toolkit files and the conversational core.
+**Creative direction, interface craft, and evidence-driven frontend engineering in one portable agent skill.**
+
+`v4.0.1` · Public edition · Hebrew / RTL · Optional local QA
+
+[Download ZIP](https://github.com/kobiAvraham304/Apple-design-pro/archive/refs/heads/main.zip) · [Install](#install-or-update) · [Explore the specimen](skills/apple-design-pro/assets/craft-example.html) · [Quality & verification](#verification) · [Roadmap](ROADMAP.md)
+
+> Formerly Apple Design Pro. The repository URL and technical skill identifier `apple-design-pro` remain unchanged so existing installations and links continue to work. Kavform Studio is a working independent brand, not affiliated with Apple.
+
+## Design beyond the default
+
+Kavform helps an agent choose a product-specific direction, implement the interface with existing project conventions, and verify what actually changed. It is not a theme, a dashboard template, or a hosted AI service.
+
+| 01 / Direction | 02 / Craft | 03 / Verification |
+| :--- | :--- | :--- |
+| Six purpose-driven profiles | Composition, typography, color | Local DOM audit and baseline comparisons |
+| Ten product playbooks | Design DNA, responsive RTL | Optional visual diff |
+| Reference analysis | Reusable CSS and motion | Structured jury and benchmark kit |
+
+## See the work
+
+- **[Relay — operational interface](skills/apple-design-pro/assets/craft-example.html):** original interactive HTML specimen with synthetic records, working filters and reversible local status actions. Download and open locally to interact.
+- **[Component workshop](skills/apple-design-pro/assets/demo.html):** scoped web primitives, responsive Hebrew/RTL and native dialog.
+- **[Creative direction](skills/apple-design-pro/references/creative.md)** · **[Optical craft](skills/apple-design-pro/references/craft.md)** · **[Benchmark method](skills/apple-design-pro/references/benchmark.md)**
+
+The examples are illustrative, not measured before/after customer results. The skill does not ship a backend or replace a project's business logic.
 
 ## Install or update
-Copy into Codex:
+
+Copy this into Codex:
 
 ```text
-Install or update Apple Design Pro from https://github.com/kobiAvraham304/Apple-design-pro. Inspect the repository and copy the complete skills/apple-design-pro directory including references, assets, benchmarks, tools and tests into the supported personal skills location for this Codex environment. Preserve unrelated skills and project files. Verify discovery and report the installed path. Do not install optional dependencies or run scripts without my permission.
+Install or update Kavform Studio (technical skill: apple-design-pro) from https://github.com/kobiAvraham304/Apple-design-pro. Inspect the repository and copy the complete skills/apple-design-pro directory including references, assets, benchmarks, tools and tests into the supported personal skills location for this Codex environment. Preserve unrelated skills and project files. Verify discovery and report the installed path. Do not install optional dependencies or run scripts without my permission.
 ```
 
-Alternatively, using the third-party skills CLI:
+Alternatively, with the third-party skills CLI:
 
 ```sh
 npx skills add https://github.com/kobiAvraham304/Apple-design-pro --skill apple-design-pro
 ```
 
-[Download ZIP](https://github.com/kobiAvraham304/Apple-design-pro/archive/refs/heads/main.zip). This is a portable skill, not a ChatGPT account-plugin installer.
+Or [download the ZIP](https://github.com/kobiAvraham304/Apple-design-pro/archive/refs/heads/main.zip), extract it and install the entire skill directory. This does not install a ChatGPT account plugin. The old identifier is deliberately retained.
 
-## What it does
+## Use it
 
-- Creative direction: choose among six purpose-driven profiles; compare compositions instead of just recoloring a template.
-- Optical craft: hierarchy, layout, typography, color, geometry, density, Hebrew RTL and responsive behavior.
-- Ten product playbooks: dashboards, tables, consumer mobile, commerce, checkout, finance, docs, editors, marketing, onboarding/settings.
-- Reference intelligence: extract transferable principles without copying branding or paid resources.
-- Motion craft and design jury: structured review with evidence, accessibility, functional gates and repair.
-- Design DNA, scoped reusable CSS, local audit and before/after reports from v3.
-- [Relay example](skills/apple-design-pro/assets/craft-example.html): original interactive operational specimen using synthetic data and local in-memory state.
-- [Benchmark](skills/apple-design-pro/references/benchmark.md): ten evaluation briefs, rating template, paired-rating validator and optional RGB image comparison. These are tools to run an experiment, not published benchmark results.
+```text
+Use Kavform Studio to redesign this product around its primary user journey.
+Keep working features and permissions intact. Compare a real baseline with
+the result, test the changed flows, and disclose any unverified checks.
+```
 
-## Run optional toolkit
+For a smaller task, ask for an audit of a screenshot or a targeted refinement. The conversational core does not require Python or a browser.
+
+## Optional engineering toolkit
+
 From `skills/apple-design-pro`, with Python 3.9+:
 
 ```sh
@@ -38,32 +63,39 @@ python tools/dna.py assets/design-dna.json
 python -m unittest discover -s tests -v
 ```
 
-To enable optional browser tests, install Playwright and Chromium in an approved environment:
+Install optional dependencies only in an approved environment:
+
 ```sh
-python -m pip install playwright
+python -m pip install playwright pillow
 python -m playwright install chromium
 python tools/audit.py --url http://127.0.0.1:3000/ --width 390 --width 1280 --out before.json
 python tools/audit.py --url http://127.0.0.1:3000/ --width 390 --width 1280 --baseline before.json --out after.json
-```
-
-For visual comparison, optionally install Pillow:
-```sh
-python -m pip install pillow
 python tools/visual_diff.py before.png after.png --out diff.png
-```
-
-For benchmark aggregation, populate a copy of `benchmarks/ratings-template.json` with complete paired human or explicitly heuristic ratings following the benchmark reference:
-```sh
 python tools/benchmark.py ratings.json
 ```
-Open the two HTML specimens locally. The audit is a heuristic, not WCAG certification; the image comparison is a pixel-change signal, not design judging. Never use private or production data in test fixtures. Tools require compatible execution access; the conversational core works without them.
+
+Populate ratings.json using [the template](skills/apple-design-pro/benchmarks/ratings-template.json) and [benchmark protocol](skills/apple-design-pro/references/benchmark.md) first. Use trusted local fixtures, not production or private data. See [toolkit instructions](skills/apple-design-pro/references/toolkit.md) for limitations and exit codes. DOM heuristics and pixel differences are not accessibility certification or aesthetic scoring.
 
 ## Verification
 
-21 unittest cases passed in the authoring environment, including v3's browser fixtures and v4's responsive/filter/review/reopen example at four widths in light and dark themes, paired benchmark validation and image comparison tests. 30 manual acceptance scenarios and 10 benchmark briefs are specified, not executed model evaluations. Full local HTTP navigation, live customer applications, Safari/iPhone and Codex installation remain unverified. No benchmark win or commercial conversion claim is made.
+Version 4.0's authoring environment reported 21 passing unittest cases, including browser fixtures, four viewport widths in light and dark themes, paired benchmark validation and image comparison. Version 4.0.1 is a branding-only patch; this does not imply a fresh run of that suite. The 30 manual acceptance scenarios and ten benchmark briefs are specifications, not completed independent model evaluations. Full local HTTP navigation, live customer projects, Safari/iPhone and clean Codex installation remain unverified. No superiority, conversion or savings claim is made.
+
+## Editions
+
+| Public edition — available now | Studio Pro — proposed, not on sale |
+| :--- | :--- |
+| Complete existing 4.0 toolkit, free to download | Additional original workflows, deeper tested design cases, and project-level regression tools |
+| Community feedback through GitHub | Potential paid pilot after validation, rights and payout review |
+| No payment or subscription required | No checkout, entitlement or launch date announced |
+
+Read the [commercial roadmap](ROADMAP.md). Existing public files remain downloadable.
 
 ## עברית
-גרסה 4.0 מתמקדת באיכות העיצוב עצמה: כיוון אמנותי, היררכיה, טיפוגרפיה, התאמה למוצר, תנועה, ביקורת עיצוב וערכת השוואה. הליבה פועלת כהנחיות ללא טרמינל; כלי בדיקה דורשים סביבת הרצה מתאימה. להורדה לחצו Download ZIP או העתיקו את הוראת ההתקנה ל-Codex.
 
-## Sources, rights and commercial readiness
-See [source register](skills/apple-design-pro/references/sources.md) and [commercial readiness](skills/apple-design-pro/references/commercial.md). Original synthesis and original toolkit examples, no upstream paid content or proprietary assets bundled. Publicly downloadable; no blanket open-source license is asserted pending rights review. No paid marketplace listing or commercial trademark clearance is claimed.
+Kavform Studio (לשעבר Apple Design Pro) הוא סקיל עצמאי לעיצוב ופיתוח ממשקים, עם תמיכה בעברית וב־RTL. הגרסה הציבורית הקיימת זמינה ללא תשלום. להורדה לחצו Download ZIP או העתיקו את הוראת ההתקנה ל-Codex. השם הטכני נשאר זהה. כלי הבדיקה דורשים סביבת פיתוח מתאימה; הליבה פועלת גם ללא טרמינל.
+
+## Sources and rights
+
+[Source register](skills/apple-design-pro/references/sources.md) · [Commercial readiness](skills/apple-design-pro/references/commercial.md) · [Changelog](CHANGELOG.md)
+
+Original workflow synthesis and original toolkit examples; no upstream paid content or proprietary assets bundled. Publicly downloadable does not mean an open-source or commercial license has been granted. No paid marketplace listing or trademark clearance is claimed. Apple trademarks belong to their owners.
