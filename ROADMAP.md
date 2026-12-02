@@ -1,26 +1,20 @@
 # Commercial roadmap
 
-Status: planning and validation, not a paid offer. Current public files and installation URLs remain available. Kavform Studio is a working brand pending trademark and rights review.
+## Completed preparation
+- Community remains publicly downloadable.
+- Independent Professional 5.0 skill, project contract and evidence checker, plus synthetic Harbor specimen.
+- 12 automated checker tests and eight Chromium fixture viewport/theme runs passed.
+- Separate commercial package and proposed USD 19 one-time price; paid checkout is not active.
 
-## Stage 1 — prove the value
-- Clean installation on a supported Codex environment.
-- Three consenting pilot projects with matched screenshots and task-based verification.
-- Controlled benchmark with identical model, budget and briefs; blind human ratings and transparent failure reports.
-- Report observed time, quality and functional results, not promised savings.
+## Before accepting payment
+- Owner confirms commercial distribution rights and brand clearance.
+- Owner completes marketplace identity/payout setup and submits separate package for review. Confirm platform terms, buyer delivery, refunds and seller obligations.
+- Test actual delivery and use in a supported agent. Run clean installation and real pilot workflows with consent.
+- No private package, payment credentials or customer data in this repository.
 
-## Stage 2 — build distinct Studio Pro value
-- Original tested screen families beyond the public component examples.
-- Project-specific design-system drift and visual-regression workflow with reproducible evidence.
-- Additional evaluation cases and documented implementation recipes.
-- A real support and update policy; paid deliverables must work independently rather than paywalling already-published files.
+## After approval
+- Link the actual marketplace listing only when it is live.
+- Collect honest feedback and paired design evidence; publish only supported claims.
+- Evaluate demand before changing price or adding a recurring plan.
 
-These features are proposed, not shipped or promised.
-
-## Stage 3 — paid pilot
-- Resolve commercial distribution rights and trademark clearance; choose a customer license.
-- Confirm seller eligibility, payout method, fees, refund rules and terms with the marketplace, including eligibility for an Israel-based seller and whether the public edition is compatible with listing rules.
-- Pilot with a small number of buyers before scaling. Suggested experiment: one-time USD 19 introductory price for a distinct working paid edition, subject to platform terms and evidence. No price is currently configured.
-- Keep the existing GitHub repository public; any new commercial package is separately distributed after approval.
-
-## Feedback
-Use GitHub Issues to report reproducible defects or propose improvements. Avoid posting credentials, production data or confidential screenshots.
+No launch date, buyer results or sales are claimed.

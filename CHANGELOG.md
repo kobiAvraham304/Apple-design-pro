@@ -1,5 +1,10 @@
 # Changelog
 
+## Professional 5.0 — preparation
+- Separate commercial skill packaged; not distributed in this repository.
+- Community 4.0.1 remains unchanged and free to download.
+- Public product page and commercial roadmap now reflect actual package preparation; payment and marketplace approval pending.
+
 ## 4.0.1 — 2026-12-02
 - New Kavform Studio working visual identity: original vector mark and banner.
 - Refreshed bilingual public product page, clearer installation and compatibility note.

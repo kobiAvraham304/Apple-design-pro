@@ -82,13 +82,16 @@ Version 4.0's authoring environment reported 21 passing unittest cases, includin
 
 ## Editions
 
-| Public edition — available now | Studio Pro — proposed, not on sale |
+| Community 4.0.1 — available now | Professional 5.0 — prepared for seller review |
 | :--- | :--- |
-| Complete existing 4.0 toolkit, free to download | Additional original workflows, deeper tested design cases, and project-level regression tools |
-| Community feedback through GitHub | Potential paid pilot after validation, rights and payout review |
-| No payment or subscription required | No checkout, entitlement or launch date announced |
+| Public creative and engineering toolkit | Independent professional workflow and project design contract |
+| Existing DOM audit, Design DNA and examples | New token/variant/state drift and evidence checker |
+| Free download and installation | Separate paid package, not in this repository |
+| Community feedback | Proposed one-time price: USD 19; not yet on sale |
 
-Read the [commercial roadmap](ROADMAP.md). Existing public files remain downloadable.
+Professional has been packaged separately. Its new checker passed 12 unit tests, and its new synthetic Harbor specimen passed interaction and overflow checks at four viewport widths in light and dark themes. These are fixture results, not real-customer or independent model evaluations. Marketplace review, seller payout verification and rights clearance are pending. No purchase link is active yet.
+
+See [Professional launch status](PROFESSIONAL.md) and [commercial roadmap](ROADMAP.md). Existing public files remain downloadable.
 
 ## עברית
 
