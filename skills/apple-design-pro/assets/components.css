@@ -1,0 +1,27 @@
+/* Optional, scoped web primitives. Adapt tokens to the actual product. */
+.adp { color-scheme: light dark; --adp-bg: #f4f5f7; --adp-surface: #fff; --adp-text: #18202a; --adp-muted: #526071; --adp-line: #d5dbe3; --adp-accent: #1756c4; --adp-on-accent: #fff; --adp-focus: #1756c4; font: 1rem/1.5 system-ui,sans-serif; color: var(--adp-text); background: var(--adp-bg); }
+@media (prefers-color-scheme: dark) { .adp { --adp-bg:#15181d; --adp-surface:#20252c; --adp-text:#f2f4f8; --adp-muted:#b8c3d1; --adp-line:#525e6e; --adp-accent:#a8c7ff; --adp-on-accent:#142947; --adp-focus:#a8c7ff; } }
+.adp *, .adp *::before, .adp *::after { box-sizing:border-box; }
+.adp :focus-visible { outline: 3px solid var(--adp-focus); outline-offset:3px; }
+.adp .adp-shell { max-inline-size:72rem; margin-inline:auto; padding:clamp(1rem,3vw,2rem); padding-block-end:max(2rem,env(safe-area-inset-bottom)); }
+.adp .adp-toolbar { display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap; margin-block-end:1rem; }
+.adp .adp-material { background:var(--adp-surface); border:1px solid var(--adp-line); border-radius:1rem; padding:.75rem; }
+@supports (backdrop-filter:blur(12px)) { .adp .adp-material { background:color-mix(in srgb,var(--adp-surface) 92%,transparent); backdrop-filter:blur(12px); } }
+.adp .adp-panel { background:var(--adp-surface); border:1px solid var(--adp-line); border-radius:1rem; padding:1rem; min-inline-size:0; }
+.adp .adp-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr)); gap:1rem; }
+.adp .adp-kpi { font-size:clamp(1.75rem,4vw,2.5rem); font-variant-numeric:tabular-nums; font-weight:650; margin-block:.15rem; }
+.adp .adp-muted { color:var(--adp-muted); }
+.adp .adp-button { font:inherit; font-weight:600; display:inline-flex; align-items:center; justify-content:center; text-align:center; min-block-size:44px; min-inline-size:44px; padding:.55rem 1rem; border:1px solid transparent; border-radius:.65rem; color:var(--adp-on-accent); background:var(--adp-accent); cursor:pointer; transition:transform 140ms ease,opacity 140ms ease; }
+.adp .adp-button:active:not(:disabled) { transform:scale(.98); }
+.adp .adp-button:disabled { opacity:.6; cursor:not-allowed; }
+.adp .adp-secondary { background:var(--adp-surface); color:var(--adp-text); border-color:var(--adp-line); }
+.adp .adp-avatar { display:inline-grid; place-items:center; inline-size:2.5rem; block-size:2.5rem; border-radius:.75rem; background:var(--adp-accent); color:var(--adp-on-accent); font-weight:650; flex:none; }
+.adp .adp-person { display:flex; align-items:center; gap:.75rem; }
+.adp .adp-scroll { overflow-x:auto; max-inline-size:100%; padding:4px; }
+.adp table { border-collapse:collapse; inline-size:100%; text-align:start; font-variant-numeric:tabular-nums; }
+.adp th,.adp td { text-align:start; padding:.75rem; border-block-end:1px solid var(--adp-line); }
+.adp input { font:inherit; min-block-size:44px; inline-size:100%; padding:.5rem .75rem; color:var(--adp-text); background:var(--adp-surface); border:1px solid var(--adp-line); border-radius:.5rem; }
+.adp dialog { max-inline-size:min(90vw,32rem); max-block-size:90dvh; overflow:auto; color:var(--adp-text); background:var(--adp-surface); border:1px solid var(--adp-line); border-radius:1rem; padding:1.5rem; }
+.adp dialog::backdrop { background:#0008; }
+@media (prefers-reduced-motion:reduce) { .adp .adp-button { transition:none; } .adp .adp-button:active:not(:disabled) { transform:none; } }
+@media (prefers-reduced-transparency:reduce),(forced-colors:active) { .adp .adp-material { background:var(--adp-surface); backdrop-filter:none; } }

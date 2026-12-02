@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "product": "Replace with actual product and user jobs",
+  "purpose": "operate",
+  "identity": {"traits": ["precise", "calm"], "avoid": ["generic", "decorative clutter"]},
+  "tokens": {"surface": "#ffffff", "text": "#17202a", "accent": "#1756c4", "space": [4, 8, 12, 16, 24, 32], "radius": [8, 12, 20]},
+  "rules": {"direction": "auto", "density": "adaptive", "motion": "purposeful with reduced-motion fallback", "glass": "control surfaces only when contrast permits"},
+  "critical_flows": [],
+  "exceptions": []
+}
