@@ -25,3 +25,15 @@ Original synthesis of publicly documented approaches; no upstream CLI, detector,
 - Emil Design Engineering: https://github.com/emilkowalski/skills — motion purpose and interaction continuity.
 - Anthropic Frontend Design: https://github.com/anthropics/skills/tree/main/skills/frontend-design — deliberate visual identity; source listing reviewed, not wholesale source adoption.
 The portable Impeccable and UI/UX Pro Max skill instructions were also consulted. All new text is an independent workflow synthesis.
+
+## 4.0 research register — public material consulted 2026-12-02
+Original application rules, not a reproduction of paid courses, design systems, or books. These public sources informed the following areas; no third-party artwork, logos, font files or paywalled content included.
+- Apple design principles, layout, typography and materials: https://developer.apple.com/design/human-interface-guidelines/ — native conventions, readable scale, adaptive layout and material separation.
+- OpenAI frontend design article and guidance: https://developers.openai.com/blog/designing-delightful-frontends-with-gpt-5-4 and https://developers.openai.com/api/docs/guides/frontend-prompt — intentional composition, product-specific content and visual references.
+- Linear design refresh: https://linear.app/now/behind-the-latest-design-refresh — calmer operational chrome, consistent placement and incremental integration.
+- Atlassian tokens: https://atlassian.design/foundations/tokens/design-tokens/ — role-based naming rather than arbitrary color values.
+- Rauno Freiberg: https://rauno.me/craft/interaction-design — interaction responsiveness; no paid course content imported.
+- Refactoring UI public preview: https://refactoringui.com/previews/line-height-is-proportional — type scale and line-height calibration; no book or paid assets imported.
+- Nielsen Norman Group: https://www.nngroup.com/articles/ten-usability-heuristics/ — usability, feedback and recovery.
+- Baymard public checkout research: https://baymard.com/research-articles/current-state-of-checkout-ux — transaction clarity and error recovery; no proprietary database imported or conversion gains promised.
+- Apple trademark guidance: https://www.apple.com/legal/intellectual-property/guidelinesfor3rdparties.html — review naming and distribution before commercial launch; not a legal clearance.

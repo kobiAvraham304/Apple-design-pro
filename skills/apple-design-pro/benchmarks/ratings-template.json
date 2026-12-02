@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "arms": [
+    "baseline",
+    "skill"
+  ],
+  "rater_type": "human or model-heuristic (replace)",
+  "ratings": []
+}

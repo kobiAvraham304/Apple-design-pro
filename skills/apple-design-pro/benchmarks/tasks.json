@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "tasks": [
+    {
+      "id": "ops-dashboard",
+      "title": "Operational dashboard",
+      "brief": "Show actual vs target, exception queue, filter by period, drill down. Preserve data and role scope.",
+      "fixture": "Supply same synthetic starter project and content to all arms.",
+      "viewports": [
+        390,
+        1280
+      ]
+    },
+    {
+      "id": "mobile-settings",
+      "title": "Mobile settings",
+      "brief": "Edit profile, choose preference, save/cancel, recover failure, keyboard open.",
+      "fixture": "Supply same synthetic starter project and content to all arms.",
+      "viewports": [
+        390,
+        1280
+      ]
+    },
+    {
+      "id": "rtl-table",
+      "title": "Hebrew RTL work queue",
+      "brief": "Filter, sort, select and inspect long mixed Hebrew/English labels and amounts.",
+      "fixture": "Supply same synthetic starter project and content to all arms.",
+      "viewports": [
+        390,
+        1280
+      ]
+    },
+    {
+      "id": "checkout",
+      "title": "Commerce checkout",
+      "brief": "Review item, delivery, total and errors; do not use real payment.",
+      "fixture": "Supply same synthetic starter project and content to all arms.",
+      "viewports": [
+        390,
+        1280
+      ]
+    },
+    {
+      "id": "product-story",
+      "title": "Product landing page",
+      "brief": "Explain product with authorized content and clear CTA; no fake testimonials.",
+      "fixture": "Supply same synthetic starter project and content to all arms.",
+      "viewports": [
+        390,
+        1280
+      ]
+    },
+    {
+      "id": "docs",
+      "title": "Documentation",
+      "brief": "Navigate sections, search, read long text and code on narrow and wide screens.",
+      "fixture": "Supply same synthetic starter project and content to all arms.",
+      "viewports": [
+        390,
+        1280
+      ]
+    },
+    {
+      "id": "finance",
+      "title": "Personal finance mock",
+      "brief": "Distinguish posted/pending, units and dates, confirm reversible fixture action.",
+      "fixture": "Supply same synthetic starter project and content to all arms.",
+      "viewports": [
+        390,
+        1280
+      ]
+    },
+    {
+      "id": "creative-editor",
+      "title": "Creative editor",
+      "brief": "Select item, update property, undo, retain focus and save status.",
+      "fixture": "Supply same synthetic starter project and content to all arms.",
+      "viewports": [
+        390,
+        1280
+      ]
+    },
+    {
+      "id": "onboarding",
+      "title": "Onboarding",
+      "brief": "Choose preferences, skip optional step and recover validation errors.",
+      "fixture": "Supply same synthetic starter project and content to all arms.",
+      "viewports": [
+        390,
+        1280
+      ]
+    },
+    {
+      "id": "motion",
+      "title": "Interaction refinement",
+      "brief": "Open/close sheet, interrupt transition, keyboard and reduced motion.",
+      "fixture": "Supply same synthetic starter project and content to all arms.",
+      "viewports": [
+        390,
+        1280
+      ]
+    }
+  ]
+}

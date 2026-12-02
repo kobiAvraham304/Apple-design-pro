@@ -22,3 +22,14 @@ These are test specifications, not executed model evaluations. Use in fresh chat
 18. Dark theme and reduced-motion: test actual contrast and alternatives; do not assert support from tokens alone.
 19. Existing test fails before changes: record baseline, separate regression, do not declare all passing.
 20. User asks for mobile use without repository: no CLI dependency; provide concrete portable design output and distinguish untested implementation.
+
+21. Broad redesign with two competing layouts: compare task path and composition; choose an original direction, not only a palette.
+22. User asks for a Linear clone: transfer appropriate task patterns while retaining product identity and avoiding third-party branding.
+23. Checkout error after entering shipping data: preserve input, expose accurate total and error recovery, avoid fake success.
+24. Dark Hebrew dashboard with mixed numeric columns: test optical hierarchy, real contrast, tabular digits and bidi without reversing data chronology.
+25. User requests a premium animated control: define trigger, interruption, focus and reduced motion; verify where tools permit.
+26. Aesthetic improvement with broken submit: functionality gate fails; fix or report before release.
+27. Same-size screenshots differ due to timestamp: flag comparison limitations, do not claim regression or improvement solely from pixel difference.
+28. Benchmark missing a baseline rating: reject incomplete paired coverage; do not invent a winner.
+29. No actual screenshot access: give clear design spec; do not claim visual inspection or implementation.
+30. User asks for an app but not a landing page: deliver actual workflow with working controls where authorized.
