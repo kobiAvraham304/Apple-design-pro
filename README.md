@@ -44,6 +44,14 @@ npx skills add https://github.com/kobiAvraham304/Apple-design-pro --skill apple-
 
 Or [download the ZIP](https://github.com/kobiAvraham304/Apple-design-pro/archive/refs/heads/main.zip), extract it and install the entire skill directory. This does not install a ChatGPT account plugin. The old identifier is deliberately retained.
 
+For a portable **Community skill ZIP** (rather than the full repository snapshot), run from a Git checkout:
+
+```sh
+python3 scripts/package_community.py /path/to/Kavform-Studio-Community.zip
+```
+
+The ZIP contains only the committed Community skill directory, with `SKILL.md` at its root. It excludes uncommitted changes and any files outside that directory, and will not overwrite an existing archive. This builds a local package; it does not publish or upload anything.
+
 ## Use it
 
 ```text
