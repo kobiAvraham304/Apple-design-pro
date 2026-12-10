@@ -25,3 +25,5 @@ Public references checked for these topics (no redistribution of source content)
 - MDN View Transition API: https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API — progressive spatial continuity; verify support.
 - Scroll Craft: https://github.com/nateherkai/scroll-craft — separate grammar, emotional pacing and device; preserve bundled MIT notice.
 Further reference leads (not reviewed here): Pentagram, Design Museum, NASA human interface resources, Information is Beautiful, Japanese design collections, game UI accessibility guidelines. Retrieve actual relevant examples on demand. Never copy a third-party identity. Apple HIG is a native/platform reference or explicit aesthetic request, not a universal style.
+
+Apple craft is a legitimate candidate for new work, not only native tasks or explicit requests: transfer content hierarchy, material, optical depth and spatial continuity without copying identity. See `expressive-craft.md` for current public sources.

@@ -4,3 +4,5 @@ Typography: compare typefaces with actual text and numbers (not brand names), ch
 Use existing Design DNA/contract validator for compatible semantic tokens; richer project profile is an additional decision record, not a replacement schema or a second token system. Never fill a new contract with sample values as final decisions.
 
 Optional decision record: `assets/product-profile.json` (nulls are prompts, not defaults). It complements the existing token/contract checker; it is not itself validated by that checker.
+
+Record expression level per major surface, product-specific material/color choices, selected choreography opportunities and why stronger or quieter alternatives fit or do not. See `expressive-craft.md`. Do not import previous project palettes.

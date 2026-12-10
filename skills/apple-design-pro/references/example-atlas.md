@@ -32,3 +32,6 @@ Same product concepts: Harbor baseline (existing Pro specimen) uses hero + queue
 - [experimental](../assets/diversity/experimental.html)
 
 Revision: mobile concepts include a direct link to the selected review section; dates isolate LTR strings and dossier gives the coverage ratio explicit weight.
+
+## Pulse — expressive craft specimen
+Open `../assets/diversity/pulse.html` locally. Original interactive synthetic library study with color, depth and contextual animation; no audio playback or backend. Inspect the rationale in `expressive-craft.md`; do not copy the palette or topology.

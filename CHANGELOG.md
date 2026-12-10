@@ -1,5 +1,10 @@
 # Changelog
 
+## Community 5.1.0 / Professional 6.1.0
+- Add Expressive Craft, a confident alternative in substantial explorations, per-surface expression levels, Apple-inspired craft and richer choreography without imposing a common style.
+- New original interactive Pulse specimen; nine Chromium fixture configurations passed.
+- Preserve all engineering gates, Creative Reset, Scroll Craft and edition separation. No price or sale-status change.
+
 ## Community 5.0.1 / Professional 6.0.1
 - Visual review: strengthen coverage ratio in dossier, isolate dates and add mobile selected-review jump link with focus transfer.
 - Re-ran 48 new specimen viewport/interaction cases; no model comparison or real-device claim.

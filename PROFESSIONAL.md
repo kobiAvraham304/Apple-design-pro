@@ -1,4 +1,4 @@
-# Kavform Studio Professional 6.0.1
+# Kavform Studio Professional 6.1.0
 
 **Separate paid edition — package prepared, sale not active.**
 
@@ -11,6 +11,10 @@ Designed for product builders who need repeatable interface decisions and eviden
 - A synthetic interactive Harbor scheduling specimen and handoff templates.
 
 The checker is not a crawler, browser scanner or accessibility certification. It verifies only supplied observations. Guidance works without a terminal; implementation and runtime testing depend on actual host access.
+
+## Expressive Craft (6.1)
+
+Shared expressive direction, material, motion and Apple-inspired craft; original Pulse interactive specimen tested in nine Chromium configurations. No commercial listing activated.
 
 ## Creative Intelligence (6.0.1)
 

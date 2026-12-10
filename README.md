@@ -4,13 +4,13 @@
 
 **Creative direction, interface craft, and evidence-driven frontend engineering in one portable agent skill.**
 
-`v5.0.1` · Public edition · Hebrew / RTL · Optional local QA
+`v5.1.0` · Public edition · Hebrew / RTL · Optional local QA
 
 [Download ZIP](https://github.com/kobiAvraham304/Apple-design-pro/archive/refs/heads/main.zip) · [Install](#install-or-update) · [Explore the specimen](skills/apple-design-pro/assets/craft-example.html) · [Quality & verification](#verification) · [Roadmap](ROADMAP.md)
 
 > Formerly Apple Design Pro. The repository URL and technical skill identifier `apple-design-pro` remain unchanged so existing installations and links continue to work. Kavform Studio is a working independent brand, not affiliated with Apple.
 
-## Creative Intelligence — Community 5.0.1
+## Creative Intelligence — Community 5.1.0
 
 This is a major architecture update, not a theme. Reset unrelated visual context, distinguish polish from radical redesign, compare three or five genuinely different structures for substantial work, build a product-specific DNA and review evidence through eleven professional lenses. Apple and Scroll Craft are optional sources, not universal visual defaults.
 
@@ -21,6 +21,10 @@ This is a major architecture update, not a theme. Reset unrelated visual context
 - [Architecture audit](skills/apple-design-pro/references/architecture-audit-v6.md) · [Three-arm benchmark protocol](skills/apple-design-pro/references/diversity-benchmark.md).
 
 The fingerprint compares declared evidence-backed categories, not pixels or creative quality. The three new staffing concepts passed selection/filter/review/undo/focus checks at four widths; the nine static examples passed overflow and heading checks at those widths. Ten descriptor unit tests passed. The independent model comparison, full accessibility, real-device and customer application tests have not been run. No quality superiority claim.
+
+## Expressive Craft — new in 5.1
+
+Explore confident, rich and immersive visual directions without forcing a universal Apple aesthetic. [Expressive craft](skills/apple-design-pro/references/expressive-craft.md) adds a deliberate surface-by-surface expression level, Apple-inspired material and spatial continuity, and motion choreography. The [Pulse specimen](skills/apple-design-pro/assets/diversity/pulse.html) is an original, interactive local visual study with three selectable moods, CSS artwork and interruptible animation. No audio playback or backend. Nine inline Chromium configurations passed (four widths × normal/reduced motion, plus one no-JS static case). This is fixture verification, not a full model or production-site benchmark.
 
 ## Design beyond the default
 
@@ -106,7 +110,7 @@ Version 4.0's authoring environment reported 21 passing unittest cases, includin
 
 ## Editions
 
-| Community 5.0.1 — available now | Professional 6.0.1 — prepared for seller review |
+| Community 5.1 — available now | Professional 6.1 — prepared for seller review |
 | :--- | :--- |
 | Public creative and engineering toolkit | Independent professional workflow and project design contract |
 | Existing DOM audit, Design DNA, examples and scroll design guidance | Token/variant/state drift checker, offline scroll score validator and original motion specimen |
