@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "fingerprints": [
+    {
+      "id": "a",
+      "product": "Harbor synthetic staffing review",
+      "state": "initial needs review; shift 1 selected",
+      "viewport": "1280x900",
+      "reference": "concept-a.html, rendered inline Chromium and interaction test",
+      "evidence": "rendered",
+      "axes": {
+        "composition": {
+          "value": "matrix+inspector",
+          "basis": "Observed authored concept A rendered initial view and source; no independent rater"
+        },
+        "navigation": {
+          "value": "top filters / select",
+          "basis": "Observed authored concept A rendered initial view and source; no independent rater"
+        },
+        "regions": {
+          "value": "wide matrix narrow right rail",
+          "basis": "Observed authored concept A rendered initial view and source; no independent rater"
+        },
+        "components": {
+          "value": "three parallel shift cells",
+          "basis": "Observed authored concept A rendered initial view and source; no independent rater"
+        },
+        "density": {
+          "value": "medium",
+          "basis": "Observed authored concept A rendered initial view and source; no independent rater"
+        },
+        "typography": {
+          "value": "large sans overview",
+          "basis": "Observed authored concept A rendered initial view and source; no independent rater"
+        },
+        "geometry": {
+          "value": "rectangular",
+          "basis": "Observed authored concept A rendered initial view and source; no independent rater"
+        },
+        "order": {
+          "value": "overview then matrix then detail",
+          "basis": "Observed authored concept A rendered initial view and source; no independent rater"
+        },
+        "data": {
+          "value": "coverage bars + exact ratio",
+          "basis": "Observed authored concept A rendered initial view and source; no independent rater"
+        },
+        "material": {
+          "value": "opaque dark",
+          "basis": "Observed authored concept A rendered initial view and source; no independent rater"
+        },
+        "journey": {
+          "value": "compare shifts then inspect",
+          "basis": "Observed authored concept A rendered initial view and source; no independent rater"
+        },
+        "motion": {
+          "value": "none beyond browser feedback",
+          "basis": "Observed authored concept A rendered initial view and source; no independent rater"
+        },
+        "cards": {
+          "value": "parallel cells",
+          "basis": "Observed authored concept A rendered initial view and source; no independent rater"
+        }
+      }
+    },
+    {
+      "id": "b",
+      "product": "Harbor synthetic staffing review",
+      "state": "initial needs review; shift 1 selected",
+      "viewport": "1280x900",
+      "reference": "concept-b.html, rendered inline Chromium and interaction test",
+      "evidence": "rendered",
+      "axes": {
+        "composition": {
+          "value": "dossier+index",
+          "basis": "Observed authored concept B rendered initial view and source; no independent rater"
+        },
+        "navigation": {
+          "value": "right index filters / select",
+          "basis": "Observed authored concept B rendered initial view and source; no independent rater"
+        },
+        "regions": {
+          "value": "dominant left selected object",
+          "basis": "Observed authored concept B rendered initial view and source; no independent rater"
+        },
+        "components": {
+          "value": "dossier plus ruled rows",
+          "basis": "Observed authored concept B rendered initial view and source; no independent rater"
+        },
+        "density": {
+          "value": "low",
+          "basis": "Observed authored concept B rendered initial view and source; no independent rater"
+        },
+        "typography": {
+          "value": "large serif selected object",
+          "basis": "Observed authored concept B rendered initial view and source; no independent rater"
+        },
+        "geometry": {
+          "value": "rules and square controls",
+          "basis": "Observed authored concept B rendered initial view and source; no independent rater"
+        },
+        "order": {
+          "value": "selected object then index",
+          "basis": "Observed authored concept B rendered initial view and source; no independent rater"
+        },
+        "data": {
+          "value": "exact ratio",
+          "basis": "Observed authored concept B rendered initial view and source; no independent rater"
+        },
+        "material": {
+          "value": "opaque paper",
+          "basis": "Observed authored concept B rendered initial view and source; no independent rater"
+        },
+        "journey": {
+          "value": "review current object or choose from index",
+          "basis": "Observed authored concept B rendered initial view and source; no independent rater"
+        },
+        "motion": {
+          "value": "none beyond browser feedback",
+          "basis": "Observed authored concept B rendered initial view and source; no independent rater"
+        },
+        "cards": {
+          "value": "none",
+          "basis": "Observed authored concept B rendered initial view and source; no independent rater"
+        }
+      }
+    },
+    {
+      "id": "c",
+      "product": "Harbor synthetic staffing review",
+      "state": "initial needs review; shift 1 selected",
+      "viewport": "1280x900",
+      "reference": "concept-c.html, rendered inline Chromium and interaction test",
+      "evidence": "rendered",
+      "axes": {
+        "composition": {
+          "value": "continuous ledger",
+          "basis": "Observed authored concept C rendered initial view and source; no independent rater"
+        },
+        "navigation": {
+          "value": "inline filters / select",
+          "basis": "Observed authored concept C rendered initial view and source; no independent rater"
+        },
+        "regions": {
+          "value": "full-width list then bottom detail",
+          "basis": "Observed authored concept C rendered initial view and source; no independent rater"
+        },
+        "components": {
+          "value": "ruled rows with horizontal bars",
+          "basis": "Observed authored concept C rendered initial view and source; no independent rater"
+        },
+        "density": {
+          "value": "medium",
+          "basis": "Observed authored concept C rendered initial view and source; no independent rater"
+        },
+        "typography": {
+          "value": "large Hebrew sans overview",
+          "basis": "Observed authored concept C rendered initial view and source; no independent rater"
+        },
+        "geometry": {
+          "value": "rules and rectangular band",
+          "basis": "Observed authored concept C rendered initial view and source; no independent rater"
+        },
+        "order": {
+          "value": "overview then ledger then detail",
+          "basis": "Observed authored concept C rendered initial view and source; no independent rater"
+        },
+        "data": {
+          "value": "coverage bars + exact ratio",
+          "basis": "Observed authored concept C rendered initial view and source; no independent rater"
+        },
+        "material": {
+          "value": "opaque light",
+          "basis": "Observed authored concept C rendered initial view and source; no independent rater"
+        },
+        "journey": {
+          "value": "scan ratios then review in bottom band",
+          "basis": "Observed authored concept C rendered initial view and source; no independent rater"
+        },
+        "motion": {
+          "value": "none beyond browser feedback",
+          "basis": "Observed authored concept C rendered initial view and source; no independent rater"
+        },
+        "cards": {
+          "value": "none",
+          "basis": "Observed authored concept C rendered initial view and source; no independent rater"
+        }
+      }
+    }
+  ]
+}

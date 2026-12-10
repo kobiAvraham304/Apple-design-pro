@@ -15,7 +15,7 @@ Use scroll-directed choreography only for a marketing, editorial, portfolio, edu
 | Gallery/catalog | Range of objects | Indexed comparison, consistent factual labels and accessible direct navigation. |
 | Split stage | Meaningful two-sided comparison | Both sides carry content; a clear resolution, readable stacked phone variant. |
 | Rhythmic cutlist | High-energy editorial | Short distinct sections; no forced pinning or slow overlapping fades. |
-Choose using task, brand and assets. Preserve normal keyboard navigation, skip links and direct access even if upstream's filmic chrome advice would remove them. Pick a second candidate only for substantial redesigns. Do not add chapters or motion to hit a quota.
+Choose using task, brand and assets. Preserve normal keyboard navigation, skip links and direct access even if upstream's filmic chrome advice would remove them. Use the Creative Intelligence divergence protocol for substantial redesigns; these grammars are candidates, not defaults. Do not add chapters or motion to hit a quota.
 
 ## Score before building
 Record brief: visual tone, journey, energy, feeling, one memorable moment, visual range, continuity preference and available/authorized assets. Under delegation label authored choices rather than inventing quotes. No fixed eight-question form when context suffices. Plan one line per beat: visitor learns / feeling / visible cause / content / device / mobile variant / static fallback / evidence. Sequence curiosity, clarity, trust or resolve as the product earns them. One meaningful peak (often clarity or proof); quiet before it; useful closing action remains visible. Do not engineer emotion to obscure costs or manipulate users.

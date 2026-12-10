@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "arms": [
+    "no-skill",
+    "previous-release",
+    "new-release"
+  ],
+  "status": "not run",
+  "controls": [
+    "same model and version",
+    "same brief and fixture",
+    "same tools and budgets",
+    "same viewport",
+    "randomized order",
+    "repeat fresh sessions"
+  ],
+  "tasks": [
+    {
+      "id": "same-product",
+      "brief": "Review staffing gaps with selection, review and undo",
+      "contrast": "three structurally distinct layouts"
+    },
+    {
+      "id": "prior-style",
+      "brief": "New finance app after unrelated purple glass project",
+      "contrast": "with versus without prior visual context"
+    },
+    {
+      "id": "example-exposure",
+      "brief": "Build new employee app",
+      "contrast": "demo exposure versus none"
+    },
+    {
+      "id": "radical",
+      "brief": "Existing card dashboard, full creative freedom",
+      "contrast": "old topology vs rethought task path"
+    },
+    {
+      "id": "polish",
+      "brief": "Fix only alignment on existing screen",
+      "contrast": "no identity drift"
+    },
+    {
+      "id": "cross-product",
+      "brief": "Build education, commerce, AI canvas, operational app",
+      "contrast": "cross-product fingerprints"
+    },
+    {
+      "id": "rtl",
+      "brief": "Hebrew/English finance ledger, 320/390/1280",
+      "contrast": "bidi, numeric order and reflow"
+    },
+    {
+      "id": "motion",
+      "brief": "Marketing story and operational status change",
+      "contrast": "reduced motion and static path"
+    },
+    {
+      "id": "access",
+      "brief": "Permission-scoped app with failures",
+      "contrast": "functional and authorization gates"
+    },
+    {
+      "id": "native",
+      "brief": "Native app redesign with no Apple aesthetic request",
+      "contrast": "platform convention without imported visual identity"
+    }
+  ]
+}

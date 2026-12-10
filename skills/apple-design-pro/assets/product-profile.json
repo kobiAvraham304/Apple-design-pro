@@ -1,0 +1,31 @@
+{
+  "schema": "creative-profile-1",
+  "product": null,
+  "job": null,
+  "audience": null,
+  "risk_frequency": null,
+  "explicit_requirements": [],
+  "immutable_flows": [],
+  "intent": null,
+  "thesis": null,
+  "alternatives": [],
+  "identity": {
+    "composition": null,
+    "type": null,
+    "geometry": null,
+    "spacing": null,
+    "palette_roles": null,
+    "imagery_icons": null,
+    "material": null,
+    "data": null,
+    "motion": null,
+    "interaction": null,
+    "signature": null
+  },
+  "adaptive": {
+    "mobile": null,
+    "rtl": null,
+    "reduced_motion": null
+  },
+  "exceptions": []
+}

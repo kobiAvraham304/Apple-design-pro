@@ -4,11 +4,23 @@
 
 **Creative direction, interface craft, and evidence-driven frontend engineering in one portable agent skill.**
 
-`v4.1.0` · Public edition · Hebrew / RTL · Optional local QA
+`v5.0.0` · Public edition · Hebrew / RTL · Optional local QA
 
 [Download ZIP](https://github.com/kobiAvraham304/Apple-design-pro/archive/refs/heads/main.zip) · [Install](#install-or-update) · [Explore the specimen](skills/apple-design-pro/assets/craft-example.html) · [Quality & verification](#verification) · [Roadmap](ROADMAP.md)
 
 > Formerly Apple Design Pro. The repository URL and technical skill identifier `apple-design-pro` remain unchanged so existing installations and links continue to work. Kavform Studio is a working independent brand, not affiliated with Apple.
+
+## Creative Intelligence — Community 5.0
+
+This is a major architecture update, not a theme. Reset unrelated visual context, distinguish polish from radical redesign, compare three or five genuinely different structures for substantial work, build a product-specific DNA and review evidence through eleven professional lenses. Apple and Scroll Craft are optional sources, not universal visual defaults.
+
+- [Decision protocol](skills/apple-design-pro/references/creative-intelligence.md)
+- [Layout intelligence](skills/apple-design-pro/references/layout-intelligence.md) · [Inspiration library](skills/apple-design-pro/references/inspiration-library.md) · [Motion identity](skills/apple-design-pro/references/motion-identity.md)
+- [Visual example atlas](skills/apple-design-pro/references/example-atlas.md): twelve original HTML specimens, including three working staffing-review concepts and nine static composition studies. Download and open locally; do not clone these as templates.
+- [Structural fingerprint](skills/apple-design-pro/references/fingerprint.md): `python tools/fingerprint.py < assets/fingerprint-example.json` from the skill directory.
+- [Architecture audit](skills/apple-design-pro/references/architecture-audit-v6.md) · [Three-arm benchmark protocol](skills/apple-design-pro/references/diversity-benchmark.md).
+
+The fingerprint compares declared evidence-backed categories, not pixels or creative quality. The three new staffing concepts passed selection/filter/review/undo/focus checks at four widths; the nine static examples passed overflow and heading checks at those widths. Ten descriptor unit tests passed. The independent model comparison, full accessibility, real-device and customer application tests have not been run. No quality superiority claim.
 
 ## Design beyond the default
 
@@ -22,7 +34,7 @@ Kavform helps an agent choose a product-specific direction, implement the interf
 
 ## New: scroll-directed craft
 
-Community 4.1 introduces a [scroll-directed design workflow](skills/apple-design-pro/references/scroll-craft.md) adapted from Nate Herk's Scroll Craft (MIT). Choose one of eight page grammars, plan a feeling curve and one product-specific signature, design dimensional heroes and mobile alternatives, and verify intermediate scroll states. Cinematic effects are opt-in for appropriate storytelling surfaces, never a default for working dashboards or checkout. No upstream runtime or external media service is required. [MIT notice](skills/apple-design-pro/references/scroll-craft-LICENSE.txt).
+Community 4.1 introduced a [scroll-directed design workflow](skills/apple-design-pro/references/scroll-craft.md) adapted from Nate Herk's Scroll Craft (MIT). Choose one of eight page grammars, plan a feeling curve and one product-specific signature, design dimensional heroes and mobile alternatives, and verify intermediate scroll states. Cinematic effects are opt-in for appropriate storytelling surfaces, never a default for working dashboards or checkout. No upstream runtime or external media service is required. [MIT notice](skills/apple-design-pro/references/scroll-craft-LICENSE.txt).
 
 ## See the work
 
@@ -94,14 +106,14 @@ Version 4.0's authoring environment reported 21 passing unittest cases, includin
 
 ## Editions
 
-| Community 4.1 — available now | Professional 5.1 — prepared for seller review |
+| Community 5.0 — available now | Professional 6.0 — prepared for seller review |
 | :--- | :--- |
 | Public creative and engineering toolkit | Independent professional workflow and project design contract |
 | Existing DOM audit, Design DNA, examples and scroll design guidance | Token/variant/state drift checker, offline scroll score validator and original motion specimen |
 | Free download and installation | Separate paid package, not in this repository |
 | Community feedback | Proposed one-time price: USD 19; not yet on sale |
 
-Professional 5.1 adds a separately packaged scroll-production workflow, offline plan validator and original layered-motion example; 12 new unit tests and nine inline Chromium configurations (eight responsive/motion cases and one no-JS case) passed in the authoring environment. This verifies the new fixture and plan logic, not video seeking, native iPhone behavior or customer results. Professional has been packaged separately. Its new checker passed 12 unit tests, and its new synthetic Harbor specimen passed interaction and overflow checks at four viewport widths in light and dark themes. These are fixture results, not real-customer or independent model evaluations. Marketplace review, seller payout verification and rights clearance are pending. No purchase link is active yet.
+Professional 5.1 added a separately packaged scroll-production workflow, offline plan validator and original layered-motion example; 12 new unit tests and nine inline Chromium configurations (eight responsive/motion cases and one no-JS case) passed in the authoring environment. This verifies the new fixture and plan logic, not video seeking, native iPhone behavior or customer results. Professional has been packaged separately. Its new checker passed 12 unit tests, and its new synthetic Harbor specimen passed interaction and overflow checks at four viewport widths in light and dark themes. These are fixture results, not real-customer or independent model evaluations. Marketplace review, seller payout verification and rights clearance are pending. No purchase link is active yet.
 
 See [Professional launch status](PROFESSIONAL.md) and [commercial roadmap](ROADMAP.md). Existing public files remain downloadable.
 

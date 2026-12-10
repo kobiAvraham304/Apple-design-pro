@@ -1,6 +1,7 @@
 # Commercial roadmap
 
 ## Completed preparation
+- Community 5.0 / Professional 6.0: Creative Intelligence architecture, evidence-based fingerprint and twelve authored visual studies; independent model benchmark still pending.
 - Community 4.1 / Professional 5.1 scroll-directed workflow; private paid package updated, 12 new score tests and nine inline Chromium cases passed.
 - Community remains publicly downloadable.
 - Independent Professional 5.0 skill, project contract and evidence checker, plus synthetic Harbor specimen.

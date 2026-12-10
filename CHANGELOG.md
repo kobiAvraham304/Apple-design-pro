@@ -1,5 +1,12 @@
 # Changelog
 
+## Community 5.0.0 / Professional 6.0.0
+- Replace aesthetic-led defaults with Creative Reset, intent routing and structural divergence. Shared modules, optional inspirations and examples; no Apple aesthetic default.
+- Add project profile, layout, typography, motion, structural fingerprint and evidence-led jury workflows.
+- Add twelve original HTML specimens (three interactive, nine static), ten fingerprint unit tests and two reproducible browser fixture tests.
+- Extend benchmark protocol to three controlled arms; no independent model trials claimed.
+- Preserve existing engineering/QA tooling, Scroll Craft attribution, public/private split and commercial status. No sale enabled.
+
 ## Community 4.1.0 / Professional 5.1.0
 - Scroll-directed storytelling adapted from Scroll Craft by Nate Herk (MIT attribution retained).
 - Public design guidance: grammar, emotional pacing, dimensional hero, device choice, mobile/static alternatives, visual verification.
