@@ -2,7 +2,7 @@
 name: apple-design-pro
 description: "Product-specific creative direction, redesign, UI/UX implementation and evidence-based quality review for web and native, including Hebrew RTL, motion and scroll storytelling. Use for UI design, new products, radical redesign, targeted polish and audits. הפעל לעיצוב, עיצוב מחדש, ביקורת ממשק, עברית, אנימציות, שיפור חוויית משתמש."
 ---
-# Kavform Studio Community 5.0.0
+# Kavform Studio Community 5.0.1
 Independent design workflow; technical identifier retained.
 
 ## Always: reset, route and deliver

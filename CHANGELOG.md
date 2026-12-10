@@ -1,5 +1,9 @@
 # Changelog
 
+## Community 5.0.1 / Professional 6.0.1
+- Visual review: strengthen coverage ratio in dossier, isolate dates and add mobile selected-review jump link with focus transfer.
+- Re-ran 48 new specimen viewport/interaction cases; no model comparison or real-device claim.
+
 ## Community 5.0.0 / Professional 6.0.0
 - Replace aesthetic-led defaults with Creative Reset, intent routing and structural divergence. Shared modules, optional inspirations and examples; no Apple aesthetic default.
 - Add project profile, layout, typography, motion, structural fingerprint and evidence-led jury workflows.

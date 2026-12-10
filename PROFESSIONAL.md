@@ -1,4 +1,4 @@
-# Kavform Studio Professional 6.0
+# Kavform Studio Professional 6.0.1
 
 **Separate paid edition — package prepared, sale not active.**
 
@@ -12,7 +12,7 @@ Designed for product builders who need repeatable interface decisions and eviden
 
 The checker is not a crawler, browser scanner or accessibility certification. It verifies only supplied observations. Guidance works without a terminal; implementation and runtime testing depend on actual host access.
 
-## Creative Intelligence (6.0)
+## Creative Intelligence (6.0.1)
 
 Professional now includes the shared creative reset, intent routing, structural alternatives, product-specific art direction, example atlas, motion identity and evidence-based fingerprint protocol. Its existing separate contract and scroll plan checkers and original Pro fixtures remain private. Three interactive specimens and nine static composition studies are also included. Ten new descriptor tests, twelve existing scroll-score tests and new browser fixture checks passed; not independent user or model benchmark results.
 

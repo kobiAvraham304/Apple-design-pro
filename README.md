@@ -4,13 +4,13 @@
 
 **Creative direction, interface craft, and evidence-driven frontend engineering in one portable agent skill.**
 
-`v5.0.0` · Public edition · Hebrew / RTL · Optional local QA
+`v5.0.1` · Public edition · Hebrew / RTL · Optional local QA
 
 [Download ZIP](https://github.com/kobiAvraham304/Apple-design-pro/archive/refs/heads/main.zip) · [Install](#install-or-update) · [Explore the specimen](skills/apple-design-pro/assets/craft-example.html) · [Quality & verification](#verification) · [Roadmap](ROADMAP.md)
 
 > Formerly Apple Design Pro. The repository URL and technical skill identifier `apple-design-pro` remain unchanged so existing installations and links continue to work. Kavform Studio is a working independent brand, not affiliated with Apple.
 
-## Creative Intelligence — Community 5.0
+## Creative Intelligence — Community 5.0.1
 
 This is a major architecture update, not a theme. Reset unrelated visual context, distinguish polish from radical redesign, compare three or five genuinely different structures for substantial work, build a product-specific DNA and review evidence through eleven professional lenses. Apple and Scroll Craft are optional sources, not universal visual defaults.
 
@@ -106,7 +106,7 @@ Version 4.0's authoring environment reported 21 passing unittest cases, includin
 
 ## Editions
 
-| Community 5.0 — available now | Professional 6.0 — prepared for seller review |
+| Community 5.0.1 — available now | Professional 6.0.1 — prepared for seller review |
 | :--- | :--- |
 | Public creative and engineering toolkit | Independent professional workflow and project design contract |
 | Existing DOM audit, Design DNA, examples and scroll design guidance | Token/variant/state drift checker, offline scroll score validator and original motion specimen |

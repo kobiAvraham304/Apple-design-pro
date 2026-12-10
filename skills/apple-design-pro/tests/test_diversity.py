@@ -20,6 +20,8 @@ class DiversityBrowser(unittest.TestCase):
                     page=self.browser.new_page(viewport={'width':width,'height':900});errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
                     try:
                         page.set_content((DIR/f'concept-{k}.html').read_text());self.assertTrue(page.evaluate('document.documentElement.scrollWidth<=innerWidth'));self.assertEqual(page.locator('#count').inner_text(),'3');page.locator('#all').click();self.assertEqual(page.locator('button[data-id]').count(),4);page.locator('button[data-id="2"]').click();page.locator('#resolve').click();self.assertEqual(page.locator('#count').inner_text(),'2');self.assertTrue(page.locator('#undo').evaluate('(e)=>e===document.activeElement'));page.locator('#undo').click();self.assertEqual(page.locator('#count').inner_text(),'3');page.locator('#open').click();self.assertEqual(page.locator('button[data-id]').count(),3);self.assertEqual(errors,[])
+                        if width<=700:
+                            page.locator('#jump').click();self.assertTrue(page.locator('#selected').evaluate('(e)=>e===document.activeElement'))
                         if k=='c': self.assertEqual(page.locator('html').get_attribute('dir'),'rtl')
                     finally:page.close()
     def test_static(self):

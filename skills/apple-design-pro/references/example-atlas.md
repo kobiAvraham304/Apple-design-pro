@@ -30,3 +30,5 @@ Same product concepts: Harbor baseline (existing Pro specimen) uses hero + queue
 - [management](../assets/diversity/management.html)
 - [education](../assets/diversity/education.html)
 - [experimental](../assets/diversity/experimental.html)
+
+Revision: mobile concepts include a direct link to the selected review section; dates isolate LTR strings and dossier gives the coverage ratio explicit weight.
