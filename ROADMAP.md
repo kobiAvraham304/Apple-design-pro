@@ -1,6 +1,7 @@
 # Commercial roadmap
 
 ## Completed preparation
+- Community 4.1 / Professional 5.1 scroll-directed workflow; private paid package updated, 12 new score tests and nine inline Chromium cases passed.
 - Community remains publicly downloadable.
 - Independent Professional 5.0 skill, project contract and evidence checker, plus synthetic Harbor specimen.
 - 12 automated checker tests and eight Chromium fixture viewport/theme runs passed.

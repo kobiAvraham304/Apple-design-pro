@@ -1,5 +1,11 @@
 # Changelog
 
+## Community 4.1.0 / Professional 5.1.0
+- Scroll-directed storytelling adapted from Scroll Craft by Nate Herk (MIT attribution retained).
+- Public design guidance: grammar, emotional pacing, dimensional hero, device choice, mobile/static alternatives, visual verification.
+- Private Professional adds offline plan validation, score template and original Strata decorative-motion specimen. 12 new unit tests and nine inline Chromium cases passed. No upstream runtime, paid API integration, or real-device video claim.
+- Paid source remains outside the public repository; marketplace sale not activated.
+
 ## Professional 5.0 — preparation
 - Separate commercial skill packaged; not distributed in this repository.
 - Community 4.0.1 remains unchanged and free to download.

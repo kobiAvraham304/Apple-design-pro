@@ -1,4 +1,4 @@
-# Kavform Studio Professional 5.0
+# Kavform Studio Professional 5.1
 
 **Separate paid edition — package prepared, sale not active.**
 
@@ -12,7 +12,17 @@ Designed for product builders who need repeatable interface decisions and eviden
 
 The checker is not a crawler, browser scanner or accessibility certification. It verifies only supplied observations. Guidance works without a terminal; implementation and runtime testing depend on actual host access.
 
+## Scroll-directed production (5.1)
+
+- Purpose-based choice of eight page grammars, feeling curve, signature interaction, layered hero and static alternatives.
+- Original offline scroll-score checker: catches conflicting device/grammar, critical-flow motion, invalid beats and missing evidence/fallback declarations. It validates declared plans, not rendered quality.
+- Original Strata specimen: scoped decorative scroll motion, normal content flow, live reduced-motion handling and cleanup. No external assets, API or automatic dependency installation. Video scrubbing and continuous-world execution are not included.
+- Adapted principles from [Scroll Craft](https://github.com/nateherkai/scroll-craft), Nate Herk (MIT); notice included in both editions.
+
 ## Release evidence
+
+5.1: 12 new score validator unit tests passed; original Strata inline Chromium fixture passed at four widths × normal/reduced motion, plus a no-JS case. Checked overflow, scroll-variable updates, anchors, preference changes, cleanup and page errors; desktop screenshot inspected. Not a real-device, video-seeking or production-site test.
+
 
 12 checker unit tests passed, including invalid input, approved exceptions, missing evidence and failing gates. The Harbor HTML specimen was tested in Chromium at 320, 390, 768 and 1280 CSS pixels in light and dark themes: filter, selection, review, undo, focus return and horizontal overflow. These checks do not establish comparative design superiority, real-device support or marketplace compatibility.
 

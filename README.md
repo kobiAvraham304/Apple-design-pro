@@ -4,7 +4,7 @@
 
 **Creative direction, interface craft, and evidence-driven frontend engineering in one portable agent skill.**
 
-`v4.0.1` · Public edition · Hebrew / RTL · Optional local QA
+`v4.1.0` · Public edition · Hebrew / RTL · Optional local QA
 
 [Download ZIP](https://github.com/kobiAvraham304/Apple-design-pro/archive/refs/heads/main.zip) · [Install](#install-or-update) · [Explore the specimen](skills/apple-design-pro/assets/craft-example.html) · [Quality & verification](#verification) · [Roadmap](ROADMAP.md)
 
@@ -19,6 +19,10 @@ Kavform helps an agent choose a product-specific direction, implement the interf
 | Six purpose-driven profiles | Composition, typography, color | Local DOM audit and baseline comparisons |
 | Ten product playbooks | Design DNA, responsive RTL | Optional visual diff |
 | Reference analysis | Reusable CSS and motion | Structured jury and benchmark kit |
+
+## New: scroll-directed craft
+
+Community 4.1 introduces a [scroll-directed design workflow](skills/apple-design-pro/references/scroll-craft.md) adapted from Nate Herk's Scroll Craft (MIT). Choose one of eight page grammars, plan a feeling curve and one product-specific signature, design dimensional heroes and mobile alternatives, and verify intermediate scroll states. Cinematic effects are opt-in for appropriate storytelling surfaces, never a default for working dashboards or checkout. No upstream runtime or external media service is required. [MIT notice](skills/apple-design-pro/references/scroll-craft-LICENSE.txt).
 
 ## See the work
 
@@ -86,18 +90,18 @@ Populate ratings.json using [the template](skills/apple-design-pro/benchmarks/ra
 
 ## Verification
 
-Version 4.0's authoring environment reported 21 passing unittest cases, including browser fixtures, four viewport widths in light and dark themes, paired benchmark validation and image comparison. Version 4.0.1 is a branding-only patch; this does not imply a fresh run of that suite. The 30 manual acceptance scenarios and ten benchmark briefs are specifications, not completed independent model evaluations. Full local HTTP navigation, live customer projects, Safari/iPhone and clean Codex installation remain unverified. No superiority, conversion or savings claim is made.
+Version 4.0's authoring environment reported 21 passing unittest cases, including browser fixtures, four viewport widths in light and dark themes, paired benchmark validation and image comparison. Version 4.0.1 was a branding patch; 4.1 adds instructional routing and attribution, not a new public browser engine. The prior suite was not rerun for Community 4.1. The 30 manual acceptance scenarios and ten benchmark briefs are specifications, not completed independent model evaluations. Full local HTTP navigation, live customer projects, Safari/iPhone and clean Codex installation remain unverified. No superiority, conversion or savings claim is made.
 
 ## Editions
 
-| Community 4.0.1 — available now | Professional 5.0 — prepared for seller review |
+| Community 4.1 — available now | Professional 5.1 — prepared for seller review |
 | :--- | :--- |
 | Public creative and engineering toolkit | Independent professional workflow and project design contract |
-| Existing DOM audit, Design DNA and examples | New token/variant/state drift and evidence checker |
+| Existing DOM audit, Design DNA, examples and scroll design guidance | Token/variant/state drift checker, offline scroll score validator and original motion specimen |
 | Free download and installation | Separate paid package, not in this repository |
 | Community feedback | Proposed one-time price: USD 19; not yet on sale |
 
-Professional has been packaged separately. Its new checker passed 12 unit tests, and its new synthetic Harbor specimen passed interaction and overflow checks at four viewport widths in light and dark themes. These are fixture results, not real-customer or independent model evaluations. Marketplace review, seller payout verification and rights clearance are pending. No purchase link is active yet.
+Professional 5.1 adds a separately packaged scroll-production workflow, offline plan validator and original layered-motion example; 12 new unit tests and nine inline Chromium configurations (eight responsive/motion cases and one no-JS case) passed in the authoring environment. This verifies the new fixture and plan logic, not video seeking, native iPhone behavior or customer results. Professional has been packaged separately. Its new checker passed 12 unit tests, and its new synthetic Harbor specimen passed interaction and overflow checks at four viewport widths in light and dark themes. These are fixture results, not real-customer or independent model evaluations. Marketplace review, seller payout verification and rights clearance are pending. No purchase link is active yet.
 
 See [Professional launch status](PROFESSIONAL.md) and [commercial roadmap](ROADMAP.md). Existing public files remain downloadable.
 
