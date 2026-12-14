@@ -1,6 +1,8 @@
 # Kavform Studio Professional 6.1.0
 
-**Separate paid edition — package prepared, sale not active.**
+**Complete Professional edition — publicly downloadable, no checkout active.**
+
+[Full skill directory](skills/kavform-studio-professional/) · [Repository ZIP](https://github.com/kobiAvraham304/Apple-design-pro/archive/refs/heads/main.zip)
 
 Designed for product builders who need repeatable interface decisions and evidence of consistency rather than an interchangeable visual theme.
 
@@ -18,7 +20,7 @@ Shared expressive direction, material, motion and Apple-inspired craft; original
 
 ## Creative Intelligence (6.0.1)
 
-Professional now includes the shared creative reset, intent routing, structural alternatives, product-specific art direction, example atlas, motion identity and evidence-based fingerprint protocol. Its existing separate contract and scroll plan checkers and original Pro fixtures remain private. Three interactive specimens and nine static composition studies are also included. Ten new descriptor tests, twelve existing scroll-score tests and new browser fixture checks passed; not independent user or model benchmark results.
+Professional now includes the shared creative reset, intent routing, structural alternatives, product-specific art direction, example atlas, motion identity and evidence-based fingerprint protocol. Its existing separate contract and scroll plan checkers and original Pro fixtures are now publicly available. Three interactive specimens and nine static composition studies are also included. Ten new descriptor tests, twelve existing scroll-score tests and new browser fixture checks passed; not independent user or model benchmark results.
 
 ## Scroll-directed production (5.1)
 
@@ -36,6 +38,6 @@ Professional now includes the shared creative reset, intent routing, structural 
 
 ## Commercial status
 
-Proposed introductory price: USD 19, one-time purchase, subject to marketplace review and seller activation. The commercial archive is intentionally absent from the public GitHub repository. No sale, subscription or checkout is currently enabled. The existing Community edition stays public. Brand and distribution rights require owner review before sale.
+The owner requested public distribution of the full current Professional source. No sale, subscription or checkout is enabled. The existing Community edition remains public. No new license or trademark clearance is claimed.
 
 For now, use GitHub Issues for public-edition feedback without posting confidential information.

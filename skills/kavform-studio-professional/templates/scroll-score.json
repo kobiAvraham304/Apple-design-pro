@@ -1,0 +1,11 @@
+{
+  "surface": "marketing",
+  "grammar": "chaptered-editorial",
+  "signature": "Show how an architectural section reveals each material layer",
+  "peak": "proof",
+  "beats": [
+    {"id":"opening","feeling":"curiosity","content":"A clear promise","device":"flow","span":1,"mobile":"stacked heading","fallback":"normal text","verify":"heading and link visible"},
+    {"id":"proof","feeling":"clarity","content":"Explain the layer assembly","device":"parallax","span":1.5,"mobile":"compact illustration","fallback":"static diagram","verify":"inspect five positions and contrast"},
+    {"id":"close","feeling":"resolve","content":"An actionable next step","device":"flow","span":0.8,"mobile":"visible link","fallback":"normal link","verify":"keyboard and direct anchor"}
+  ]
+}

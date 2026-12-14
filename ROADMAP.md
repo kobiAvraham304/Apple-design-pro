@@ -1,4 +1,6 @@
-# Commercial roadmap
+# Distribution roadmap
+
+The complete Professional 6.1 source is now publicly available at the owner's request. Earlier commercial preparation below is historical; any future paid edition must offer separate value.
 
 ## Completed preparation
 - Community 5.1 / Professional 6.1: expressive craft and original Pulse specimen; nine fixture configurations passed.
@@ -13,7 +15,7 @@
 - Owner confirms commercial distribution rights and brand clearance.
 - Owner completes marketplace identity/payout setup and submits separate package for review. Confirm platform terms, buyer delivery, refunds and seller obligations.
 - Test actual delivery and use in a supported agent. Run clean installation and real pilot workflows with consent.
-- No private package, payment credentials or customer data in this repository.
+- No payment credentials or customer data in this repository.
 
 ## After approval
 - Link the actual marketplace listing only when it is live.

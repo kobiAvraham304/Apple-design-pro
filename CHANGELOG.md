@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-14 — complete public distribution
+- Publish all 54 Professional 6.1.0 skill files alongside Community 5.1.0.
+- Add installation instructions for both skills; no changes to their source versions, licenses or private account plugin.
+- No checkout active; prior commercial exclusivity no longer applies to these published files.
+
 ## Community 5.1.0 / Professional 6.1.0
 - Add Expressive Craft, a confident alternative in substantial explorations, per-surface expression levels, Apple-inspired craft and richer choreography without imposing a common style.
 - New original interactive Pulse specimen; nine Chromium fixture configurations passed.

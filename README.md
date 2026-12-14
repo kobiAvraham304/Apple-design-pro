@@ -4,7 +4,7 @@
 
 **Creative direction, interface craft, and evidence-driven frontend engineering in one portable agent skill.**
 
-`v5.1.0` · Public edition · Hebrew / RTL · Optional local QA
+`Professional v6.1.0 + Community v5.1.0` · Complete public download · Hebrew / RTL · Optional local QA
 
 [Download ZIP](https://github.com/kobiAvraham304/Apple-design-pro/archive/refs/heads/main.zip) · [Install](#install-or-update) · [Explore the specimen](skills/apple-design-pro/assets/craft-example.html) · [Quality & verification](#verification) · [Roadmap](ROADMAP.md)
 
@@ -49,6 +49,22 @@ Community 4.1 introduced a [scroll-directed design workflow](skills/apple-design
 The examples are illustrative, not measured before/after customer results. The skill does not ship a backend or replace a project's business logic.
 
 ## Install or update
+
+For the **complete edition (both skills)**, copy into Codex:
+
+```text
+Install or update both complete Kavform Studio skills from https://github.com/kobiAvraham304/Apple-design-pro. Copy skills/apple-design-pro and skills/kavform-studio-professional into the supported personal skills directory for this Codex environment, preserving every file and directory. Use Professional 6.1 as the primary design skill and Community 5.1 for complementary QA tools. Preserve unrelated skills. Inspect and verify discovery, version, file counts and internal references. Do not install optional dependencies or execute scripts without my permission.
+```
+
+Install both using the optional third-party skills CLI:
+
+```sh
+npx skills add https://github.com/kobiAvraham304/Apple-design-pro --skill kavform-studio-professional --skill apple-design-pro
+```
+
+[Professional source](skills/kavform-studio-professional/) · [Full repository ZIP](https://github.com/kobiAvraham304/Apple-design-pro/archive/refs/heads/main.zip)
+
+### Community only (legacy installation)
 
 Copy this into Codex:
 
@@ -110,20 +126,20 @@ Version 4.0's authoring environment reported 21 passing unittest cases, includin
 
 ## Editions
 
-| Community 5.1 — available now | Professional 6.1 — prepared for seller review |
+| Community 5.1 — public | Professional 6.1 — public |
 | :--- | :--- |
 | Public creative and engineering toolkit | Independent professional workflow and project design contract |
 | Existing DOM audit, Design DNA, examples and scroll design guidance | Token/variant/state drift checker, offline scroll score validator and original motion specimen |
-| Free download and installation | Separate paid package, not in this repository |
-| Community feedback | Proposed one-time price: USD 19; not yet on sale |
+| Free download and installation | Complete Professional source in this repository |
+| Community feedback | Download without payment; no checkout active |
 
-Professional 5.1 added a separately packaged scroll-production workflow, offline plan validator and original layered-motion example; 12 new unit tests and nine inline Chromium configurations (eight responsive/motion cases and one no-JS case) passed in the authoring environment. This verifies the new fixture and plan logic, not video seeking, native iPhone behavior or customer results. Professional has been packaged separately. Its new checker passed 12 unit tests, and its new synthetic Harbor specimen passed interaction and overflow checks at four viewport widths in light and dark themes. These are fixture results, not real-customer or independent model evaluations. Marketplace review, seller payout verification and rights clearance are pending. No purchase link is active yet.
+Professional 5.1 added a separately packaged scroll-production workflow, offline plan validator and original layered-motion example; 12 new unit tests and nine inline Chromium configurations (eight responsive/motion cases and one no-JS case) passed in the authoring environment. This verifies the new fixture and plan logic, not video seeking, native iPhone behavior or customer results. Professional is now also publicly distributed in full. Its new checker passed 12 unit tests, and its new synthetic Harbor specimen passed interaction and overflow checks at four viewport widths in light and dark themes. These are fixture results, not real-customer or independent model evaluations. No purchase link is active. Public distribution does not grant a new license.
 
 See [Professional launch status](PROFESSIONAL.md) and [commercial roadmap](ROADMAP.md). Existing public files remain downloadable.
 
 ## עברית
 
-Kavform Studio (לשעבר Apple Design Pro) הוא סקיל עצמאי לעיצוב ופיתוח ממשקים, עם תמיכה בעברית וב־RTL. הגרסה הציבורית הקיימת זמינה ללא תשלום. להורדה לחצו Download ZIP או העתיקו את הוראת ההתקנה ל-Codex. השם הטכני נשאר זהה. כלי הבדיקה דורשים סביבת פיתוח מתאימה; הליבה פועלת גם ללא טרמינל.
+Kavform Studio (לשעבר Apple Design Pro) הוא סקיל עצמאי לעיצוב ופיתוח ממשקים, עם תמיכה בעברית וב־RTL. שתי המהדורות המלאות, Community ו-Professional, זמינות להורדה ללא תשלום. להורדת כל הסקיל השתמשו בהוראת ההתקנה הראשונה. להורדה לחצו Download ZIP או העתיקו את הוראת ההתקנה ל-Codex. השם הטכני נשאר זהה. כלי הבדיקה דורשים סביבת פיתוח מתאימה; הליבה פועלת גם ללא טרמינל.
 
 ## Sources and rights
 

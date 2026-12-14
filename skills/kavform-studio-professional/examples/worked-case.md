@@ -1,0 +1,10 @@
+# Worked example — Harbor scheduling workspace (synthetic)
+A fictional team scheduler has a week grid, 8 unprioritized metric cards, and an edit dialog that loses unsaved values on error. Supervisor's main task: resolve staffing gaps without losing week context. This is an illustrative design exercise; no real users or deployed system were tested.
+
+Direction A: weekly grid first, gaps indicated per day. Direction B: exception queue first with a selected day and inline context. Select B for exception resolution, keep grid one action away; if user mainly schedules entire weeks, A could win. Visual signature: aligned day/shift/coverage numbers on the same decision spine. Use neutral canvas, status labels and one accent for selection. No decorative charts; period, coverage units and refresh time matter more.
+
+At desktop: header with week and team, exception count and next action; queue with date/shift/required/assigned; work panel with coverage and actual people list (authorized data only). At 390px: week context stays visible; queue list opens accessible detail; sticky action must not cover focus or keyboard. Empty shows no unresolved gaps only after successful load. Error provides retry and leaves draft intact. No fake employee data in actual app.
+
+Example contract roles: `text.primary`, `text.secondary`, `surface.canvas`, `space.group`, `action.primary`; component `button/primary` requires default, pending, disabled, error. Save pending prevents duplicate submit; acknowledge only on response; failure preserves selection. On permission denial, do not offer an unauthorized workaround.
+
+Example evidence: in the synthetic audit fixture, spacing 12 at compact-row is approved; spacing 20 in settings is drift; two required button states are missing; responsive gate fails, keyboard is not tested, data integrity is unsampled. Report not release-ready. Fix actual cause in project, retest the precise original flow; do not change the contract merely to remove findings. This illustrates how the checker distinguishes drift, exceptions, failures and coverage gaps.

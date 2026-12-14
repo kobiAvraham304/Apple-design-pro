@@ -1,0 +1,13 @@
+{
+  "contract": {
+    "tokens": {"text.primary": "#152820", "space.group": 16},
+    "components": {"button": {"primary": ["default", "pending", "disabled", "error"]}},
+    "gates": ["critical-task", "keyboard-focus", "responsive", "data-integrity"],
+    "exceptions": [{"role":"space.group","value":12,"location":"compact-row","reason":"Dense row inset"}]
+  },
+  "evidence": {
+    "tokens": [{"role":"text.primary","value":"#152820","location":"header"},{"role":"space.group","value":12,"location":"compact-row"},{"role":"space.group","value":20,"location":"settings"}],
+    "components": [{"component":"button","variant":"primary","state":"default","location":"settings"},{"component":"button","variant":"primary","state":"pending","location":"settings"}],
+    "gates": [{"id":"critical-task","status":"pass","evidence":"Synthetic scenario only: save acknowledged"},{"id":"keyboard-focus","status":"not-tested","evidence":"Synthetic scenario: no keyboard test"},{"id":"responsive","status":"fail","evidence":"Synthetic scenario: action clipped"}]
+  }
+}

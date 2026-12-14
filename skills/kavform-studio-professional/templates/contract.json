@@ -1,0 +1,6 @@
+{
+  "tokens": {"text.primary": "#152820", "space.group": 16},
+  "components": {"button": {"primary": ["default", "pending", "disabled", "error"]}},
+  "gates": ["critical-task", "keyboard-focus", "responsive", "data-integrity"],
+  "exceptions": []
+}
